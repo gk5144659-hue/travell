@@ -1,0 +1,445 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    background: url('img/landscapeee.png')center/cover no-repeat;
+    background-size: cover;
+    width:100%;
+    height: 600px;
+    overflow: hidden;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  color: #fff;
+  opacity: 1;
+}
+
+.ser-tour {
+    position: relative;
+    bottom: 24rem;
+    color: white;
+    font-size: xxx-large;
+}
+
+.ser-tour p{
+    text-align: center;
+}
+
+h2{
+    font-family: "Yesteryear", cursive;
+    text-align: center;
+}
+
+.abc {
+    background-color: white;
+    width: 40rem;
+    height: 101rem;
+    position: relative;
+    left: 27rem;
+    bottom: 13.1rem;
+    box-shadow: 0 0 15px 3px rgba(0, 0, 0, 0.3);
+}
+
+.four-icon{
+    display: flex;
+    justify-content: space-around;
+    background-color: #80808030;
+}
+
+.four-icon span {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  gap: 8px;
+}
+
+.four-icon span:hover{
+    background-color: white;
+}
+
+.card {
+    display: flex;
+    padding: 15px;
+}
+
+.price{
+    color: #e85a4f;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.price span{
+    color: gray;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+.rating{
+    margin-top: 8px;
+    font-size: 16px;
+}
+
+p.ex {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    width: 350px;
+    padding: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.dress {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap:20px;
+    color: red;
+    padding:15px;
+}
+
+.dress span{
+    color: #000;
+    font-family: Arial, sans-serif;
+}
+
+.dress p {
+    font-size: large;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 700px;
+    font-family: Arial, sans-serif;
+}
+
+.list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.list span {
+    display: flex;
+    align-items: center;
+    color: #000;
+}
+
+
+.icon {
+    width: 15px;
+    height: 15px;
+    border: 2px solid #000;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    margin-right: 8px;
+    font-weight: bold;
+}
+
+.cross::before {
+    content: "×";
+    position: relative;
+    top: -1px;
+}
+
+
+.tick::before {
+    content: "✓";
+    position: relative;
+    top: -1px;
+}
+
+.text-gallery {
+    padding: 10px;
+    font-family: Arial, sans-serif
+}
+
+h3.f-heading {
+    font-size: xx-large;
+}
+
+.six-img{
+     display: grid;
+     grid-template-columns: repeat(3, 1fr);
+     gap: 10px;
+     padding: 10px;
+     overflow: hidden;
+}
+
+.img-1{
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.mountain{
+    width: 100%;
+    height: 200px;
+}
+
+.up{
+    animation:scrollup 8s linear infinite;
+}
+
+@keyframes scrollup{
+    0%{transform: translateY(100%);}
+    100%{transform: translateY(-100%);}
+}
+
+.down{
+    animation:scrolldown 8s linear infinite;
+}
+
+@keyframes scrolldown{
+     0%{transform: translateY(-100%);}
+    100%{transform: translateY(100%);}
+}
+
+footer {
+width: 100%;
+background-image: url("img/Footer\ img.png");
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center; 
+padding: 60px 8%;
+border-top: 1px solid #ddd;
+}
+
+
+.footer-container {
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+}
+
+.footer-title {
+font-size: 20px;
+font-weight: bold;
+margin-bottom: 15px;
+color: #1d2d50;
+}
+.footer-col {
+    line-height: 2;
+}
+
+.footer-text {
+color: #666;
+margin-bottom: 18px;
+line-height: 1.6;
+}
+
+.text-hover{
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.text-hover:hover{
+    border-bottom: 2px solid black;
+    overflow: hidden;
+}
+
+
+.social-icons i {
+margin-right: 12px;
+font-size: 20px;
+color: #d46b55;
+cursor: pointer;
+}
+
+
+ul {
+list-style: none;
+}
+
+.newsletter input {
+width: 70%;
+padding: 12px;
+border-radius: 8px;
+border: 1px solid #ccc;
+margin-right: 8px;
+}
+
+
+.newsletter button {
+padding: 12px 20px;
+background: #d46b55;
+color: #fff;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+transform: translate(16rem, -3.5rem);
+}
+
+
+.newsletter button:hover {
+background: #b95746;
+}
+
+
+.copyright {
+text-align: center;
+margin-top: 40px;
+padding-top: 20px;
+color: #555;
+border-top: 1px solid #ddd;
+}
+
+
+@media (max-width: 992px) {
+
+  header{
+    height: 450px;
+  }
+
+  nav ul {
+    gap: 1.5rem;
+    margin: 2rem;
+    font-size: medium;
+    flex-wrap: wrap;
+  }
+
+  .ser-tour {
+    bottom: 18rem;
+    font-size: xx-large;
+  }
+
+  .abc {
+    width: 90%;
+    left: 5%;
+    height: auto;
+    bottom: 8rem;
+  }
+
+  .four-icon {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  p.ex {
+    width: 100%;
+  }
+
+  .dress {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .list {
+    grid-template-columns: 1fr;
+  }
+
+  .six-img {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  footer {
+    padding: 40px 5%;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .newsletter button {
+    transform: translate(0, 10px);
+    width: 100%;
+  }
+
+  .newsletter input {
+    width: 100%;
+  }
+}
+
+
+@media (max-width: 576px) {
+
+  header {
+    height: 350px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 1rem;
+    margin: 1rem;
+  }
+
+  .ser-tour {
+    bottom: 12rem;
+    font-size: x-large;
+  }
+
+  .abc {
+    width: 95%;
+    left: 2.5%;
+    bottom: 5rem;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  .four-icon span {
+    font-size: 14px;
+  }
+
+  .price {
+    font-size: 16px;
+  }
+
+  .rating {
+    font-size: 14px;
+  }
+
+  .six-img {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 10px;
+  }
+
+  .img-1 {
+    min-width: 80%;
+    scroll-snap-align: center;
+  }
+
+  .up,
+  .down {
+    animation: none; /* mobile pe animation band */
+  }
+
+  .img-1,
+  .mountain {
+    height: 180px;
+  }
+
+  .footer-title {
+    font-size: 18px;
+  }
+
+  .social-icons i {
+    font-size: 18px;
+  }
+
+  .copyright {
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,159 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+.hero{
+    background:url("https://cdn.pixabay.com/photo/2017/02/28/22/00/on-wood-2106951_1280.jpg") center/cover no-repeat;
+    height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  color: #fff;
+  opacity: 1;
+}
+
+.overlay{
+    background:rgba(0,0,0,0.6);
+    padding:40px;
+    border-radius:10px;
+}
+
+.overlay h1{
+    font-size:48px;
+}
+
+.overlay p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+.overlay button{
+    padding:12px 25px;
+    background:#e85a4f;
+    color:white;
+    border:none;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.overlay button:hover{
+    background:#c8463b;
+}
+
+.services{
+    padding:60px 10%;
+    text-align:center;
+}
+
+.services h2{
+    margin-bottom:30px;
+    font-size:32px;
+}
+
+.services-box{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.card{
+    background:#f5f5f5;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#e85a4f;
+}
+
+
+.why{
+    background:#1d2d50;
+    color:white;
+    padding:60px 10%;
+    text-align:center;
+}
+
+.why-box{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    margin-top:20px;
+    gap:15px;
+}
+
+
+.cta{
+    background:#e85a4f;
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+.cta button{
+    margin-top:15px;
+    padding:12px 22px;
+    border:none;
+    background:white;
+    color:#e85a4f;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+
+@media(max-width:900px){
+
+  .services-box{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .why-box{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .overlay h1{
+    font-size:36px;
+  }
+}
+
+
+@media(max-width:600px){
+
+  .services-box{
+    grid-template-columns:1fr;
+  }
+
+  .why-box{
+    grid-template-columns:1fr;
+  }
+
+  .hero{
+    height:65vh;
+  }
+
+  .overlay{
+    padding:20px;
+  }
+
+  .overlay h1{
+    font-size:26px;
+  }
+
+  .overlay p{
+    font-size:14px;
+  }
+}
